@@ -1,0 +1,17 @@
+{
+ "corpus": "mv/national/acts",
+ "path": "maldives/national/acts",
+ "acts": 175,
+ "future_branch": "future",
+ "publisher": "Attorney General's Office of the Maldives (mvlaw.gov.mv)",
+ "name": "Maldives",
+ "code": "MV",
+ "language": "dv",
+ "coverage": "175 acts, 213 dated versions from 1978-03-11 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "1978-03-11",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Attorney General's Office of the Maldives (mvlaw.gov.mv).",
+ "in_force_trailer": "In-force"
+}
