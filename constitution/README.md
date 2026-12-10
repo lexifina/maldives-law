@@ -327,3 +327,5 @@ Constitution · 9 versions, from 2008-08-07 (latest in force: 2025-12-01) · <ht
 | Chapter before Art. 261 | [chapter-261.md](chapter-261.md) | 0 |  |
 | Chapter before Art. 268 | [chapter-268.md](chapter-268.md) | 0 |  |
 | Chapter before Art. 275 | [chapter-275.md](chapter-275.md) | 0 |  |
+
+- [notes.json](notes.json): transitional provisions recorded as spent (Arts. 296, 300, 301), with the official records that confirm it; written by tools/constitution/notes.py. Schedules 1-3: schedule-1.md, schedule-2.md, schedule-3.md.
