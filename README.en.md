@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution and 174 statutes from the Attorney General's Office, with 205 versions in force from 1978 to 2026. The Constitution (9 versions, from 2008), the Penal Code (7), the Contract Act, the Companies Act (2) and the Family Act (3) are kept article by article with their amendments; the other 170 statutes are one file each, 3 of them with earlier versions. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions, and [`data/versions.json`](data/versions.json) gives each version's source page.
 
-The Constitution and those four statutes are in named folders, one file per article (`constitution/art-109.md` is Article 109 of the Constitution, who may be elected President); the other statutes are in `law-<id>/text.md`, by the act's number on mvlaw.gov.mv (`law-109/text.md` is the ވަޒީފާއާބެހޭ ޤާނޫނު, the Employment Act, Law No. 2/2008). Each folder's `README.md` lists its provisions.
+The Constitution (`constitution/`) and those four statutes (`laws/penal-code/`, `laws/contract-act/`, `laws/companies-act/`, `laws/family-act/`) are in named folders, one file per article (`constitution/art-109.md` is Article 109 of the Constitution, who may be elected President); the other statutes are in `laws/law-<id>/text.md`, by the act's number on mvlaw.gov.mv (`laws/law-109/text.md` is the ވަޒީފާއާބެހޭ ޤާނޫނު, the Employment Act, Law No. 2/2008). Each folder's `README.md` lists its provisions.
 
 The text is in Dhivehi, in Thaana script, as mvlaw.gov.mv publishes it. An English translation is not part of this record.
 
