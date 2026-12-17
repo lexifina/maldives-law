@@ -2,6 +2,16 @@
 "layout": "laws/<act id>/ (every statute: ޤާނޫނު, Law No. <n>/<year>); constitution/ stays at the top",
 "since": "2026-12-17",
 "note": "Act folders before the layout move were at the top of the repository, named by the act id; paths maps each id to its folder.",
+"place": [
+[
+"constitution",
+"constitution"
+],
+[
+"(?!constitution$|constitucion$)[a-z][a-z0-9-]*",
+"laws/\\g<0>"
+]
+],
 "paths": {
 "companies-act": "laws/companies-act",
 "constitution": "constitution",
